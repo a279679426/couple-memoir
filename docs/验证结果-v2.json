@@ -1,0 +1,17 @@
+[
+  {
+    "command": "pnpm run test:node",
+    "exitCode": 0,
+    "summary": "ℹ tests 61\nℹ suites 0\nℹ pass 61\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 2453.711708"
+  },
+  {
+    "command": "pnpm run test:commercial",
+    "exitCode": 0,
+    "summary": "ℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 494.083708"
+  },
+  {
+    "command": "pnpm run test:memoir",
+    "exitCode": 0,
+    "summary": "ℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 221.900125"
+  }
+]

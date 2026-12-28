@@ -1,0 +1,12 @@
+[
+  {
+    "command": "pnpm run test:node",
+    "exitCode": 0,
+    "summary": "ℹ tests 61\nℹ suites 0\nℹ pass 61\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 2416.049334\n$ node --test tests/standalone.test.mjs tests/entry-ui.test.mjs tests/pet-album-ui.test.mjs tests/recovery-code.test.mjs tests/album-ai.test.mjs tests/album-search-ui.test.mjs"
+  },
+  {
+    "command": "pnpm run test:commercial",
+    "exitCode": 0,
+    "summary": "ℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 463.859333\n$ node --test tests/commercial.test.mjs"
+  }
+]
