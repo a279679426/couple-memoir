@@ -1,17 +1,28 @@
-# couple-memoir
+# Couple Memoir
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Deployable personalized memoir application.**
+Assemble photos, stories and wishes into a digital keepsake for two. Organize chapters by year and connect each story to the photos behind it.
 
-Try the customizable memoir workflow with fictional copy and approved test images.
+```mermaid
+flowchart LR
+  A["Stories and photos"] --> B["Shared memory"] --> C["Yearly chapter"] --> D["Album view"]
+```
 
-## Getting started
+## Check the data model
 
-Read the local deployment and client configuration examples before supplying content.
+Test the data layer with Node.js 22.18+. Inspect `client.config.example.json` to see which fields can vary across deployments.
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+```sh
+node --test tests/home-domain.test.mjs
+```
 
-## Project entry point
+Start with the ten domain tests. Follow the cover image through `public/memoir.js` and the management view to understand how stories and albums share photos.
 
-[package.json](package.json)
+## Usage notes
+
+The full build also needs `vendor/couple-ludo/gameLogic.ts`, `public/vendor/` and `deploy/node/environment.example`. Restore matching copies and run `pnpm run build:node` before `pnpm run test:memoir`.
+
+## Files and resources
+
+[client.config.example.json](client.config.example.json) · [public/memoir.js](public/memoir.js) · [scripts/build-node.mjs](scripts/build-node.mjs) · [scripts/package-client.mjs](scripts/package-client.mjs) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)

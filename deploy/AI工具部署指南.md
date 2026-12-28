@@ -1,5 +1,7 @@
 # 使用 AI 工具协助部署 Couple Home
 
+> 构建前请先恢复 vendor/couple-ludo/gameLogic.ts、public/vendor/ 和 deploy/node/environment.example。
+
 本指南介绍如何让 Qoder、WorkBuddy、豆包和 Trae 协助部署，包含可以直接复制的任务说明。工具界面和权限随版本变化；本文依据官方说明和本仓库的部署文档整理，**尚未用这些工具在真实云服务器上完成部署验收**。
 
 ## 先选择目标
@@ -46,7 +48,7 @@ Host couple-home-server
 
 ```text
 请帮我在这台电脑本地试用 Couple Home：
-https://github.com/liu7866/couple-home
+https://github.com/a279679426/couple-memoir
 
 请先检查当前目录和环境，阅读 README 及 deploy/node/部署说明.md。
 在独立目录克隆仓库，按文档检查或准备 Node.js 和 pnpm，安装依赖，
@@ -63,7 +65,7 @@ https://github.com/liu7866/couple-home
 先在工具中连接目标服务器，确认机器、账号和工作目录，再发送：
 
 ```text
-请协助部署 https://github.com/liu7866/couple-home 的独立 Node.js 版。
+请协助部署 https://github.com/a279679426/couple-memoir 的独立 Node.js 版。
 目标是我已连接并授权的 Linux 服务器；请先确认实际主机、工作目录、
 已有服务和数据，再阅读 README、deploy/README.md 和
 deploy/node/部署说明.md。如果发现已有小屋或数据，请先说明备份与更新方案，
@@ -88,7 +90,7 @@ deploy/node/部署说明.md。如果发现已有小屋或数据，请先说明�
 先确认独立 Node 版已在服务器启动，并准备好可用域名、源站 HTTPS 证书和自己的 Cloudflare 账号。如果 AI 工具没有 Cloudflare 控制台访问能力，可以让它给出步骤，由使用者自己在控制台操作。
 
 ```text
-请根据 https://github.com/liu7866/couple-home 中的
+请根据 https://github.com/a279679426/couple-memoir 中的
 deploy/cloudflare.md，协助我把已有的独立 Node 服务器接入 Cloudflare。
 先确认目标服务器、域名、DNS 和源站 HTTPS 证书，保留现有数据和服务。
 在我完成必要的 Cloudflare 登录或授权后，协助设置域名解析；

@@ -1,5 +1,7 @@
 # 自己的电脑 + Cloudflare Tunnel
 
+> 构建前请先恢复 vendor/couple-ludo/gameLogic.ts、public/vendor/ 和 deploy/node/environment.example。
+
 这条路线让自己的电脑运行 Couple Home 的独立 Node.js 后端，Cloudflare Tunnel 提供外网访问入口。下面以 Windows PowerShell 为例，Linux / macOS 可参考相同的端口和来源配置，并结合 [Cloudflare 官方说明](https://developers.cloudflare.com/tunnel/get-started/)调整命令。
 
 `浏览器 → Cloudflare → cloudflared → 电脑上的 Node.js 后端 → 本机数据库和照片`
@@ -10,14 +12,14 @@
 
 ## 开始前
 
-1. 按 [README](../README.md#独立部署与本地使用)准备 Git、Node.js 22.18 或更新版本、pnpm 11.25.0，然后获取源码并构建：
+1. 按 [README](../README.md)准备 Git、Node.js 22.18 或更新版本、pnpm 11.25.0，然后获取源码并构建：
 
    ```powershell
-   git clone https://github.com/liu7866/couple-home.git
-   cd couple-home
+   git clone https://github.com/a279679426/couple-memoir.git
+   cd couple-memoir
    pnpm install --frozen-lockfile
    pnpm run build:node
-   pnpm run test:node
+   node --test tests/home-domain.test.mjs
    ```
 
 2. 从 [Cloudflare 官方下载页面](https://developers.cloudflare.com/tunnel/downloads/)安装 Windows 版 `cloudflared`，新开 PowerShell 运行 `cloudflared --version`。如果命令找不到，请检查安装路径或使用程序的完整路径。Windows 上的 `cloudflared` 需要按官方说明手动更新。

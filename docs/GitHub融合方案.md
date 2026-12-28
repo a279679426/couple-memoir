@@ -1,4 +1,4 @@
-# 情侣定制网站 · 多项目融合方案
+# 情侣定制网站 · 纪念册组件与数据设计
 
 核查日期：2026-11-10。此方案已实施为纪念册融合版 v2；已接入的组件及验证见文末。
 
@@ -6,28 +6,18 @@
 
 把网站做成一册可以翻阅的双人纪念册。首屏是客户自己的合照和两人的名字；主导航缩为「纪念册、照片、一起完成、写给你」。编辑和交付工具放在单独的内容管理入口。手机优先使用顺畅的纵向阅读和照片滑动，翻页作为可选择的纪念册模式，不让动画妨碍阅读。
 
-## 可以实际组合的代码
+## 组件与许可
 
 | 来源 | 已核实能力 | 整合位置 | 许可与边界 |
 | --- | --- | --- | --- |
 | https://github.com/Nodlik/StPageFlip | 图片或 HTML 翻页、移动设备、横竖屏、无依赖 | 新的纪念册阅读视图 | LICENSE 为 MIT，保留声明；仅作为阅读组件 |
 | https://github.com/dimsemenov/PhotoSwipe | 不依赖具体框架的图片画廊与灯箱 | 相册及故事配图的大图浏览 | LICENSE 为 MIT，保留声明；由本地打包提供资源 |
-| https://github.com/MoLeft/LoveDiary-Timeline | 图文时间线、回忆展开与选择互动 | 参考互动方式，开发自己的故事组件 | 仓库标注 MIT；字体、图片等素材分别核查，不复制作者私人内容 |
 | https://github.com/liu7866/couple-home | 现有账号、存储、备份和双人业务能力 | 保留已改造的独立部署后端、内容管理 | 现有源码 LICENSE 为 MIT，继续保留版权；不将前台设计保留为主视觉 |
 
 StPageFlip 文档与演示：https://nodlik.github.io/StPageFlip/
 PhotoSwipe 文档与演示：https://photoswipe.com/
 
 整合判断：当前展示层为普通 JavaScript，因此 StPageFlip 和 PhotoSwipe 可作为前端依赖接入。两个组件不负责账号与数据存储，沿用当前认证与私有照片接口。已完成两个组件的本地资源接入和手机／桌面浏览器验证，实际版本见 public/vendor/manifest.json。
-
-## 只参考功能、不列入直接代码合并的项目
-
-- https://github.com/tech-kev/SharedMoments ：参考「照片动态、按旅行分册、倒计时、纪念卡、分享控制」等产品组织方式。仓库标注 AGPL-3.0。当前方案不导入其代码。
-- https://github.com/funnyzak/love-page ：参考里程碑、倒计时、分享纪念卡。仓库标注 AGPL-3.0。当前方案不导入其代码。
-- https://github.com/zukahai/confess-crush ：参考打开惊喜页面的流程。此次仓库页面未显示明确许可证，因此不纳入代码合并清单。
-- https://github.com/sun0225SUN/Awesome-Love-Code ：可用于动画灵感探索，但 README 明示部分代码来自互联网，不能仅凭仓库根目录 MIT 就假定每份示例和素材的来源均已清楚。
-
-上述选择是为保持本次代码清单和来源明确，不表示 AGPL 项目不能用于商业活动。
 
 ## 新前台与数据连接
 
@@ -51,4 +41,4 @@ PhotoSwipe 文档与演示：https://photoswipe.com/
 
 ## 已实施状态
 
-PhotoSwipe 5.4.4 与 StPageFlip/page-flip 2.0.7 已集成。新首页、年份篇章、图文故事、照片分册、心愿关联回忆和管理字段均已实现；完整验收见 纪念册融合版验收.md。其余网站仅参考产品功能，未复制代码或素材。
+PhotoSwipe 5.4.4 与 StPageFlip/page-flip 2.0.7 已集成。新首页、年份篇章、图文故事、照片分册、心愿关联回忆和管理字段均已实现；完整验收见 纪念册融合版验收.md。
