@@ -1,6 +1,8 @@
 # Couple Memoir
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/couple-memoir.html)
+
+## How can I build a page-turning photo album organized by year?
 
 Assemble photos, stories and wishes into a digital keepsake for two. Organize chapters by year and connect each story to the photos behind it.
 
@@ -20,6 +22,8 @@ node --test tests/home-domain.test.mjs
 Start with the ten domain tests. Follow the cover image through `public/memoir.js` and the management view to understand how stories and albums share photos.
 
 ## Usage notes
+
+10 data logic tests passed. The standalone build is incomplete.
 
 The full build also needs `vendor/couple-ludo/gameLogic.ts`, `public/vendor/` and `deploy/node/environment.example`. Restore matching copies and run `pnpm run build:node` before `pnpm run test:memoir`.
 

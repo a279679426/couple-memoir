@@ -1,6 +1,8 @@
 # 两人之间 · 互动纪念册
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/couple-memoir.html)
+
+## 怎么把合照和故事按年份排成翻页纪念册？
 
 将合照、故事和心愿编成可翻阅的双人纪念册。按年份组织篇章，照片和文字共用同一条回忆记录。
 
@@ -20,6 +22,8 @@ node --test tests/home-domain.test.mjs
 先检查 10 项基础测试。再对照 `public/memoir.js` 和管理入口，追踪一张封面照片如何关联到故事和分册。
 
 ## 使用说明
+
+10 项数据逻辑测试通过。 独立构建缺少配置模板、游戏逻辑源码及 public/vendor/ 资源。
 
 完整构建还需要 `vendor/couple-ludo/gameLogic.ts`、`public/vendor/` 和 `deploy/node/environment.example`。恢复对应版本并运行 `pnpm run build:node` 后才能执行 `pnpm run test:memoir`。
 
